@@ -1,0 +1,11 @@
+{
+	"appId": "com.falor.messenger",
+	"appName": "Falor",
+	"webDir": "dist",
+	"plugins": {
+		"StatusBar": {
+			"style": "DARK",
+			"backgroundColor": "#0d0a1c"
+		}
+	}
+}
