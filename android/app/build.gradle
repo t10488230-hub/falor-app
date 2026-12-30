@@ -1,10 +1,10 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace = "com.polydev.app"
+    namespace = "com.falor.messenger"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.polydev.app"
+        applicationId "com.falor.messenger"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
